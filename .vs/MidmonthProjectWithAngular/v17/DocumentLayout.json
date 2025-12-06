@@ -1,0 +1,133 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\USSL\\Downloads\\Angular Project for Mid-Month\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{62B61F30-DD43-B583-6787-80CAB42EE35A}|ProductManager\\productmanager.client\\productmanager.client.esproj|c:\\users\\ussl\\downloads\\angular project for mid-month\\productmanager\\productmanager.client\\src\\app\\add-product\\add-product.component.html||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{62B61F30-DD43-B583-6787-80CAB42EE35A}|ProductManager\\productmanager.client\\productmanager.client.esproj|solutionrelative:productmanager\\productmanager.client\\src\\app\\add-product\\add-product.component.html||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{62B61F30-DD43-B583-6787-80CAB42EE35A}|ProductManager\\productmanager.client\\productmanager.client.esproj|c:\\users\\ussl\\downloads\\angular project for mid-month\\productmanager\\productmanager.client\\src\\app\\edit-product\\edit-product.component.html||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{62B61F30-DD43-B583-6787-80CAB42EE35A}|ProductManager\\productmanager.client\\productmanager.client.esproj|solutionrelative:productmanager\\productmanager.client\\src\\app\\edit-product\\edit-product.component.html||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{62B61F30-DD43-B583-6787-80CAB42EE35A}|ProductManager\\productmanager.client\\productmanager.client.esproj|c:\\users\\ussl\\downloads\\angular project for mid-month\\productmanager\\productmanager.client\\src\\app\\view-products\\view-products.component.html||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{62B61F30-DD43-B583-6787-80CAB42EE35A}|ProductManager\\productmanager.client\\productmanager.client.esproj|solutionrelative:productmanager\\productmanager.client\\src\\app\\view-products\\view-products.component.html||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{62B61F30-DD43-B583-6787-80CAB42EE35A}|ProductManager\\productmanager.client\\productmanager.client.esproj|c:\\users\\ussl\\downloads\\angular project for mid-month\\productmanager\\productmanager.client\\src\\app\\home\\home.component.html||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{62B61F30-DD43-B583-6787-80CAB42EE35A}|ProductManager\\productmanager.client\\productmanager.client.esproj|solutionrelative:productmanager\\productmanager.client\\src\\app\\home\\home.component.html||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{62B61F30-DD43-B583-6787-80CAB42EE35A}|ProductManager\\productmanager.client\\productmanager.client.esproj|c:\\users\\ussl\\downloads\\angular project for mid-month\\productmanager\\productmanager.client\\src\\app\\add-product\\add-product.component.ts||{0F2454B1-A556-402D-A7D0-1FDE7F99DEE0}",
+      "RelativeMoniker": "D:0:0:{62B61F30-DD43-B583-6787-80CAB42EE35A}|ProductManager\\productmanager.client\\productmanager.client.esproj|solutionrelative:productmanager\\productmanager.client\\src\\app\\add-product\\add-product.component.ts||{0F2454B1-A556-402D-A7D0-1FDE7F99DEE0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{62B61F30-DD43-B583-6787-80CAB42EE35A}|ProductManager\\productmanager.client\\productmanager.client.esproj|c:\\users\\ussl\\downloads\\angular project for mid-month\\productmanager\\productmanager.client\\src\\app\\nav\\nav.component.html||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{62B61F30-DD43-B583-6787-80CAB42EE35A}|ProductManager\\productmanager.client\\productmanager.client.esproj|solutionrelative:productmanager\\productmanager.client\\src\\app\\nav\\nav.component.html||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{62B61F30-DD43-B583-6787-80CAB42EE35A}|ProductManager\\productmanager.client\\productmanager.client.esproj|c:\\users\\ussl\\downloads\\angular project for mid-month\\productmanager\\productmanager.client\\src\\app\\app-routing.module.ts||{0F2454B1-A556-402D-A7D0-1FDE7F99DEE0}",
+      "RelativeMoniker": "D:0:0:{62B61F30-DD43-B583-6787-80CAB42EE35A}|ProductManager\\productmanager.client\\productmanager.client.esproj|solutionrelative:productmanager\\productmanager.client\\src\\app\\app-routing.module.ts||{0F2454B1-A556-402D-A7D0-1FDE7F99DEE0}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "view-products.component.html",
+              "DocumentMoniker": "C:\\Users\\USSL\\Downloads\\Angular Project for Mid-Month\\ProductManager\\productmanager.client\\src\\app\\view-products\\view-products.component.html",
+              "RelativeDocumentMoniker": "ProductManager\\productmanager.client\\src\\app\\view-products\\view-products.component.html",
+              "ToolTip": "C:\\Users\\USSL\\Downloads\\Angular Project for Mid-Month\\ProductManager\\productmanager.client\\src\\app\\view-products\\view-products.component.html",
+              "RelativeToolTip": "ProductManager\\productmanager.client\\src\\app\\view-products\\view-products.component.html",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAbAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001512|",
+              "WhenOpened": "2025-12-01T06:29:16.44Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "add-product.component.html",
+              "DocumentMoniker": "C:\\Users\\USSL\\Downloads\\Angular Project for Mid-Month\\ProductManager\\productmanager.client\\src\\app\\add-product\\add-product.component.html",
+              "RelativeDocumentMoniker": "ProductManager\\productmanager.client\\src\\app\\add-product\\add-product.component.html",
+              "ToolTip": "C:\\Users\\USSL\\Downloads\\Angular Project for Mid-Month\\ProductManager\\productmanager.client\\src\\app\\add-product\\add-product.component.html",
+              "RelativeToolTip": "ProductManager\\productmanager.client\\src\\app\\add-product\\add-product.component.html",
+              "ViewState": "AgIAACcAAAAAAAAAAAAAADUAAAAoAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001512|",
+              "WhenOpened": "2025-12-01T02:48:34.812Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "add-product.component.ts",
+              "DocumentMoniker": "C:\\Users\\USSL\\Downloads\\Angular Project for Mid-Month\\ProductManager\\productmanager.client\\src\\app\\add-product\\add-product.component.ts",
+              "RelativeDocumentMoniker": "ProductManager\\productmanager.client\\src\\app\\add-product\\add-product.component.ts",
+              "ToolTip": "C:\\Users\\USSL\\Downloads\\Angular Project for Mid-Month\\ProductManager\\productmanager.client\\src\\app\\add-product\\add-product.component.ts",
+              "RelativeToolTip": "ProductManager\\productmanager.client\\src\\app\\add-product\\add-product.component.ts",
+              "ViewState": "AgIAADMAAAAAAAAAAAAAADAAAAAtAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003213|",
+              "WhenOpened": "2025-12-01T02:45:39.478Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "edit-product.component.html",
+              "DocumentMoniker": "C:\\Users\\USSL\\Downloads\\Angular Project for Mid-Month\\ProductManager\\productmanager.client\\src\\app\\edit-product\\edit-product.component.html",
+              "RelativeDocumentMoniker": "ProductManager\\productmanager.client\\src\\app\\edit-product\\edit-product.component.html",
+              "ToolTip": "C:\\Users\\USSL\\Downloads\\Angular Project for Mid-Month\\ProductManager\\productmanager.client\\src\\app\\edit-product\\edit-product.component.html",
+              "RelativeToolTip": "ProductManager\\productmanager.client\\src\\app\\edit-product\\edit-product.component.html",
+              "ViewState": "AgIAACEAAAAAAAAAAAAAADcAAABeAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001512|",
+              "WhenOpened": "2025-12-01T05:43:35.413Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "nav.component.html",
+              "DocumentMoniker": "C:\\Users\\USSL\\Downloads\\Angular Project for Mid-Month\\ProductManager\\productmanager.client\\src\\app\\nav\\nav.component.html",
+              "RelativeDocumentMoniker": "ProductManager\\productmanager.client\\src\\app\\nav\\nav.component.html",
+              "ToolTip": "C:\\Users\\USSL\\Downloads\\Angular Project for Mid-Month\\ProductManager\\productmanager.client\\src\\app\\nav\\nav.component.html",
+              "RelativeToolTip": "ProductManager\\productmanager.client\\src\\app\\nav\\nav.component.html",
+              "ViewState": "AgIAABEAAAAAAAAAAAAkwDEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001512|",
+              "WhenOpened": "2025-12-01T05:27:25.442Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "home.component.html",
+              "DocumentMoniker": "C:\\Users\\USSL\\Downloads\\Angular Project for Mid-Month\\ProductManager\\productmanager.client\\src\\app\\home\\home.component.html",
+              "RelativeDocumentMoniker": "ProductManager\\productmanager.client\\src\\app\\home\\home.component.html",
+              "ToolTip": "C:\\Users\\USSL\\Downloads\\Angular Project for Mid-Month\\ProductManager\\productmanager.client\\src\\app\\home\\home.component.html",
+              "RelativeToolTip": "ProductManager\\productmanager.client\\src\\app\\home\\home.component.html",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAASAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001512|",
+              "WhenOpened": "2025-12-01T04:08:26.104Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "app-routing.module.ts",
+              "DocumentMoniker": "C:\\Users\\USSL\\Downloads\\Angular Project for Mid-Month\\ProductManager\\productmanager.client\\src\\app\\app-routing.module.ts",
+              "RelativeDocumentMoniker": "ProductManager\\productmanager.client\\src\\app\\app-routing.module.ts",
+              "ToolTip": "C:\\Users\\USSL\\Downloads\\Angular Project for Mid-Month\\ProductManager\\productmanager.client\\src\\app\\app-routing.module.ts",
+              "RelativeToolTip": "ProductManager\\productmanager.client\\src\\app\\app-routing.module.ts",
+              "ViewState": "AgIAADcAAAAAAAAAAAAswDoAAAAhAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003213|",
+              "WhenOpened": "2025-12-01T03:06:14.105Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,39 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36603.0
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "AngularProject", "AngularProject", "{8D51AE10-7DA2-4572-B7EE-3C31286A73DF}"
+EndProject
+Project("{54A90642-561A-4BB1-A94E-469ADEE60C69}") = "productmanager.client", "ProductManager\productmanager.client\productmanager.client.esproj", "{62B61F30-DD43-B583-6787-80CAB42EE35A}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "ProductManager.Server", "ProductManager\ProductManager.Server\ProductManager.Server.csproj", "{0744528E-A7E0-4DFA-B27D-200008A3E5C5}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{62B61F30-DD43-B583-6787-80CAB42EE35A}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{62B61F30-DD43-B583-6787-80CAB42EE35A}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{62B61F30-DD43-B583-6787-80CAB42EE35A}.Debug|Any CPU.Deploy.0 = Debug|Any CPU
+		{62B61F30-DD43-B583-6787-80CAB42EE35A}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{62B61F30-DD43-B583-6787-80CAB42EE35A}.Release|Any CPU.Build.0 = Release|Any CPU
+		{62B61F30-DD43-B583-6787-80CAB42EE35A}.Release|Any CPU.Deploy.0 = Release|Any CPU
+		{0744528E-A7E0-4DFA-B27D-200008A3E5C5}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{0744528E-A7E0-4DFA-B27D-200008A3E5C5}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{0744528E-A7E0-4DFA-B27D-200008A3E5C5}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{0744528E-A7E0-4DFA-B27D-200008A3E5C5}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(NestedProjects) = preSolution
+		{62B61F30-DD43-B583-6787-80CAB42EE35A} = {8D51AE10-7DA2-4572-B7EE-3C31286A73DF}
+		{0744528E-A7E0-4DFA-B27D-200008A3E5C5} = {8D51AE10-7DA2-4572-B7EE-3C31286A73DF}
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {F77621F2-6BAB-49AC-B29F-8C459CEAAAE3}
+	EndGlobalSection
+EndGlobal

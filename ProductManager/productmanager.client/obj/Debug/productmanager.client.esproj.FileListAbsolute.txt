@@ -1,0 +1,7 @@
+D:\Round_56\Module_12_Angular\BasicToAdvanceAngular\ProductManager\productmanager.client\obj\Debug\productmanager.client.esproj.CoreCompileInputs.cache
+D:\Round_65\Module_12_Angular\Class10\ProductManager\productmanager.client\obj\Debug\productmanager.client.esproj.CoreCompileInputs.cache
+C:\Users\REHAN\Downloads\Class10\ProductManager\productmanager.client\obj\Debug\productmanager.client.esproj.CoreCompileInputs.cache
+C:\Users\REHAN\Downloads\Angular Project for Mid-Month\ProductManager\productmanager.client\obj\Debug\productmanager.client.esproj.CoreCompileInputs.cache
+C:\Users\USSL\Downloads\Angular Project for Mid-Month\ProductManager\productmanager.client\obj\Debug\productmanager.client.esproj.CoreCompileInputs.cache
+C:\Users\USSL\Downloads\Master Details Crud using Angular\ProductManager\productmanager.client\obj\Debug\productmanager.client.esproj.CoreCompileInputs.cache
+C:\Users\USSL\Downloads\MasterDetailsCrudAspDotNetCoreApiUsingAngular\ProductManager\productmanager.client\obj\Debug\productmanager.client.esproj.CoreCompileInputs.cache

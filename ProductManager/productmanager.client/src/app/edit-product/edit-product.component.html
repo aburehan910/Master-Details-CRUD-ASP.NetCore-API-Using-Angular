@@ -1,0 +1,56 @@
+
+<div class="container py-4 bg-white">
+  <form>
+    <div class="card shadow-sm mb-4">
+      <div class="card-body">
+
+        ## ✨ Add New Product
+        <hr class="text-secondary"> <div class="row g-3">
+          <div class="col-md-6">
+            <label class="form-label">Name</label>
+            <input type="text" name="name" class="form-control" [(ngModel)]="productObj.name" placeholder="Product Name">
+          </div>
+          <div class="col-md-6">
+            <label class="form-label">Color</label>
+            <input type="text" name="color" class="form-control" [(ngModel)]="productObj.color" placeholder="Color">
+          </div>
+          <div class="col-md-6">
+            <label class="form-label">Weight</label>
+            <input type="number" name="weight" class="form-control" [(ngModel)]="productObj.weight" placeholder="Weight">
+          </div>
+          <div class="col-md-6 d-flex align-items-end">
+            <button (click)="addNewProduct()" type="button" class="btn btn-secondary w-100">Add New Product</button>
+          </div>
+        </div>
+
+      </div>
+    </div>
+
+    <div *ngIf="productList.length>0" class="card shadow-sm">
+      <div class="card-body">
+
+        ## 📝 Update Products
+        <hr class="text-secondary"> <div class="table-responsive">
+          <table class="table table-hover align-middle">
+            <thead>
+            </thead>
+            <tbody>
+              <tr *ngFor="let p of productList">
+                <td>{{p.name}}</td>
+                <td>
+                  <button (click)="deleteProduct(p,productList)" class="btn btn-outline-secondary btn-sm">Delete</button>
+                </td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </div>
+
+    <div class="row mt-4 mb-3 g-3">
+      <div class="col-md-6">
+        <input type="text" [(ngModel)]="productCateObj.name" name="categoryName"
+               class="form-control" placeholder="Enter Category Name (for Edit Product)">
+      </div>
+      <div class="col-md-6">
+        <button (click)="updateCategory()" type="submit" class="btn btn-secondary w-100">Edit Product

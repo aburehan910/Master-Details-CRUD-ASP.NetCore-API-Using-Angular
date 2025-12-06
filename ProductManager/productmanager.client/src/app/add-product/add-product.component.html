@@ -1,0 +1,105 @@
+<div class="container py-4">
+  <form>
+
+    <div class="card shadow-sm mb-4">
+      <div class="card-body">
+
+        <h2 class="mb-3 text-secondary"> {{ isEditMode ? 'Edit Product' : 'Add New Product' }}</h2>
+        <hr class="text-light">
+
+        <div class="row g-3">
+          <div class="col-md-6">
+            <label class="form-label text-secondary">Name</label>
+            <input type="text" name="name" class="form-control" [(ngModel)]="productObj.name" placeholder="Product Name">
+          </div>
+          <div class="col-md-6">
+            <label class="form-label text-secondary">Color</label>
+            <input type="text" name="color" class="form-control" [(ngModel)]="productObj.color" placeholder="Color">
+          </div>
+          <div class="col-md-6">
+            <label class="form-label text-secondary">Product Number</label>
+            <input type="text" name="productNumber" class="form-control" [(ngModel)]="productObj.productNumber" placeholder="Product Number">
+          </div>
+          <div class="col-md-6">
+            <label class="form-label text-secondary">Size</label>
+            <input type="number" name="Size" class="form-control" [(ngModel)]="productObj.size" placeholder="Size">
+          </div>
+          <div class="col-md-6">
+            <label class="form-label text-secondary">Standard Cost</label>
+            <input type="number" name="standardCost" class="form-control" [(ngModel)]="productObj.standardCost" placeholder="Standard Cost">
+          </div>
+          <div class="col-md-6">
+            <label class="form-label text-secondary">List Price</label>
+            <input type="number" name="listPrice" class="form-control" [(ngModel)]="productObj.listPrice" placeholder="List Price">
+          </div>
+          <div class="col-md-6">
+            <label class="form-label text-secondary">Weight</label>
+            <input type="number" name="weight" class="form-control" [(ngModel)]="productObj.weight" placeholder="Weight">
+          </div>
+          <div class="col-md-6 d-flex align-items-end">
+            <button (click)="addNewProduct()"
+                    type="button"
+                    class="btn w-100"
+                    [ngClass]="isProductEditMode ? 'btn-secondary' : 'btn-outline-secondary'">
+              {{ isProductEditMode ? 'Update Product' : 'Add New Product' }}
+            </button>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div *ngIf="productList.length>0" class="card shadow-sm">
+      <div class="card-body">
+
+        <h3 class="mb-3 text-secondary">Products List</h3>
+        <hr class="text-light">
+
+        <div class="table-responsive">
+          <table class="table table-bordered table-striped table-hover align-middle">
+
+            <thead class="bg-dark text-white">
+              <tr>
+                <th>Name</th>
+                <th>Product Number</th>
+                <th>Color</th>
+                <th>Standard Cost</th>
+                <th>List Price</th>
+                <th>Size</th>
+                <th>Weight</th>
+                <th>Action</th>
+              </tr>
+            </thead>
+
+            <tbody>
+              <tr *ngFor="let p of productList; let i = index">
+                <td>{{p.name}}</td>
+                <td>{{p.productNumber}}</td>
+                <td>{{p.color}}</td>
+                <td>{{p.standardCost}}</td>
+                <td>{{p.listPrice}}</td>
+                <td>{{p.size}}</td>
+                <td>{{p.weight}}</td>
+                <td>
+                  <button (click)="editProduct(p, i)" class="btn btn-outline-secondary btn-sm me-2">Edit</button>
+                  <button (click)="deleteProduct(p,productList)" class="btn btn-outline-danger btn-sm">Delete</button>
+                </td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </div>
+
+    <div class="row mt-4 mb-3 g-3">
+      <div class="col-md-6">
+        <input type="text" [(ngModel)]="productCateObj.name" name="categoryName"
+               class="form-control" placeholder="Enter Category Name">
+      </div>
+      <div class="col-md-6">
+        <button (click)="addCategory()" type="button" class="btn btn-secondary w-100">
+          {{ isEditMode ? 'Update' : 'Save Product Category' }}
+        </button>
+      </div>
+    </div>
+  </form>
+</div>
